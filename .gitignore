@@ -55,6 +55,8 @@ yarn-error.log
 
 # Bundle artifact
 *.jsbundle
+# Never commit Metro output here — release APK must use Gradle-generated Hermes/JSC bundle only
+android/app/src/main/assets/index.android.bundle
 
 # Ruby / CocoaPods
 **/Pods/
